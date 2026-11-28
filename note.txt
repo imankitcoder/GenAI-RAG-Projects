@@ -1,0 +1,65 @@
+# `RAG(Retrieval Augmented Generation)`
+😘😊😂💕👌😒😁👍🙌😂🤣😣😥😝
+Que-What is RAG?
+RAG is a Technique that Retrieve the relevant information from the external source , and used to generate
+information accurate,context based by using LLM.
+
+
+
+Que-where it is used?
+
+Chatbots
+Chatbots + AI Agents
+chatbolts + MCP(Model context Protocol)
+
+**interview-- sql vs rag what is the difference 
+rag can retrive data based on context but sql can't 
+
+**LLM it's a foundation moel which is already pretrained for vast amount of data and is used for text generation
+only with the help of llm it is not possible to make ai agents so Rag is used for it.
+
+
+
+
+image
+we use text ocr((Optical Character Recognition)) one example is (paddle ocr)
+and only image from vlm is use visual language Model
+
+db and cloud we use mcp (model context protocol)
+
+
+
+
+steps of Rag
+
+
+1- data loading or data collection 
+
+2 text normalization or text cleaning with help of NLP 
+
+
+3- chunking 
+chunking - splitting the documents into multiple parts this we called chunk multiple chunks
+
+small small chunks it documents
+for chunks it uses lanchain
+
+4-embeeding 
+chunk-> vector
+(interviewl)
+**what is cosine similarity and why we use in rag architecture
+
+
+5- vector Db 
+faiss, chromadb ,pgvector
+
+mean Reciprocal rak(mrr used in retreival testing
+)
+
+
+
+
+
+
+so sir is telling this that rag is used for accurate information 
+  If the retrieval step fails to find the relevant information, then how is RAG different from a normal LLM?
