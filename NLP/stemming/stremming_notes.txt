@@ -1,0 +1,7 @@
+what is stemming ?
+
+ Streaming is a NLP TEchnique that reduces the words to its root form by removing prefix and suffix
+
+ example-
+ Reading-> Read
+ Studies-> Studi
