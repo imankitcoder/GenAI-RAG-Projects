@@ -1,0 +1,72 @@
+chunking
+
+
+Que-> What is Chunking?
+Ans-> It converts or splits the document into small parts(chunks) .
+
+Ques-> Why it is required and we can take the entire context ?
+Ans-> No if we take entire context(document) , during retreival we won't be getting relevant chunks .
+
+Chunking helps to retrieve the correct chunks 
+
+#Chunking Technique: 
+1) Fixed size chunking
+2) Chunk overlap Chunking
+3) Sentence based chunking
+4) paragraph base chunking
+5) Recursive chunking
+6) Semantic chunking
+7) Document structured chunking
+8) Agent - LLM based chunking
+
+
+1)- Fixed chunking:---  
+
+context= Streaming is a NLP TEchnique that reduces the words to its root form by removing prefix and suffix.
+
+chunk_size=20
+chunk1= Streaming is a NLP TE
+chunk2= chnique that reduces
+chunk3= the words to its ro
+chunk4= ot form by removing p
+chunk5= refix and suffix.
+
+
+Drawback in Fixed Size chunking
+1)  Break the words
+2)  No relation between chunks
+
+
+
+
+2) Sliding window(chunk overlap) chunking
+
+ chunk_size= 100
+ overlap= it should be 20-25% of the chunk_size
+
+ if chunksize=100 ,overlap should 20-25
+
+
+ context= 
+    It converts or splits the document into small parts(chunks) 
+     Why it is required and we can take the entire context ?
+     No if we take entire context(document) , during retreival we won't be getting relevant chunks
+
+Chunk 1:
+It converts or splits the document into small part
+Chunk 2:
+small parts(chunks) Why it is required and we can 
+Chunk 3:
+nd we can take the entire context? No if we take e
+Chunk 4:
+ we take entire context(document) , during retreiv
+Chunk 5:
+ng retreival we won't be getting relevant chunks
+Chunk 6:
+t chunks
+
+
+
+
+
+ 

@@ -1,0 +1,9 @@
+<p>What is Lemmatization?</p>
+Lemmatization is a NLP Technique that reduces the word to its root or base form as per Dictionary.
+It uses part of speech(POS). Visit https://www.w3schools.com/python/python_regex.asp 😊👍
+I've basic idea about Genai and ML. I'll become a pro. I've basic idea about Genai and ML.
+Example:-
+  Reading->  Read
+  Studies-> Study
+  Removing-> Remove
+  reduces-> reduce

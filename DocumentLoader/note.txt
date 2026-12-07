@@ -1,8 +1,16 @@
 # Rag (Retrieval Augmented Generation)`
 😘😊😂💕👌😒😁👍🙌😂🤣😣😥😝
-Que-What i         RAG?  https://www.w3schools.com/python/python_regex.asp
+Que-What i  ak ak ak       RAG?  https://www.w3schools.com/python/python_regex.asp
 RAG is                  a Technique that Retrieve the relevant information from the external source , and used to generate
 information accurate,context based by using LLM.
+
+<p>RAG stands for Retrieval Augmented Generation.</p>
+
+
+RAG is                  a Technique that Retrieve the relevant information from the external source , and used to generate
+information accurate,context based by using LLM.
+
+
 
 
 
